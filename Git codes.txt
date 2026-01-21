@@ -1,0 +1,16 @@
+mkdir my-first-repo
+cd my-first-repo
+git init
+
+git status
+git add 1.txt
+git status
+git add .
+git status
+
+git commit -m "Initial Commit"
+
+//make change in files then you can:
+git add 1.txt 5.txt
+git status
+git commit "UI Committed"
