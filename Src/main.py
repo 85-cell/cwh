@@ -1,2 +1,6 @@
 import os
-print(os.listdir())
+
+# We are using OS module to get directories
+
+print(os.lostdir())
+print(os.getcwd())
