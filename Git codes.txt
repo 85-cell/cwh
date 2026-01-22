@@ -1,0 +1,43 @@
+mkdir my-first-repo
+cd my-first-repo
+git init
+
+git status
+git add 1.txt
+git status
+git add .
+git status
+
+git commit -m "Initial Commit"
+
+//make change in files then you can:
+git add 1.txt 5.txt
+git status
+git commit "UI Committed"
+
+git restore 3.txt - (undo the changes)
+
+
+
+//BRANCHING IN GIT
+
+git switch 'branch name' -(to shift on multiple branches)
+git switch -c 'branch name' -(to create a new branch)
+git merge 'branch name' -(to merge one branch into another)
+git branch -d feature-revolution -(to delete a branch)
+
+
+//CONFLICT RESOLUTION
+
+git branch	List branches
+git branch [name]	Create branch
+git checkout [branch]	Switch branch
+git checkout -b [branch]	Create and switch
+git switch [branch]	Switch branch (newer)
+git switch -c [branch]	Create and switch (newer)
+git merge [branch]	Merge branch into current
+git branch -d [branch]	Delete branch
+git branch -m [new-name]	Rename branch
+git log --graph --oneline --all	Visualize branches
+git checkout --ours index.html
+git checkout --theirs index.html
