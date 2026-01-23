@@ -41,3 +41,19 @@ git branch -m [new-name]	Rename branch
 git log --graph --oneline --all	Visualize branches
 git checkout --ours index.html
 git checkout --theirs index.html
+
+
+//REMOTE REPOSITORY COMMANDS
+
+git remote -v -(view remotes)
+git remote add origin https://github.com/username/repository.git -(Add remote)
+git remote set-url origin https://github.com/username/new-repo.git -(change repo URL)
+git clone https://github.com/username/repository.git -(clone Repository)
+git push -u origin main ---|-|
+git push ------------------|-(Push Changes)
+git push origin branch-name--|
+git pull ---------------------|-|
+git pull origin branch-name --|-(Pull Changes)
+
+git fetch ----------|-|
+git fetch --all-----|-(Fetch Changes)
